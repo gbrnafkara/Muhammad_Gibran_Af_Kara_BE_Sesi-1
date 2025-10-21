@@ -1,0 +1,34 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  background: #f1f1f1;
+}
+
+.container {
+  /* width: 100%; */
+  background-color: #fafafa;
+  height: 100vh;
+  /* background-color: #fafafa; */
+  margin: 0px 160px;
+  padding: 10px 0;
+  /* border: 1px black solid; */
+  /* border-radius: 28px; */
+}
+
+/* .wrapper {
+  background-color: #126adf;
+} */
+
+.wrapper {
+  margin: 24px auto;
+  width: 90%;
+  background: linear-gradient(-45deg, #124170, #67c090);
+  border-radius: 12px;
+  padding: 16px;
+  /* border: 10px white solid; */
+}
