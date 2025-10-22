@@ -10,25 +10,131 @@ body {
 }
 
 .container {
-  /* width: 100%; */
   background-color: #fafafa;
-  height: 100vh;
-  /* background-color: #fafafa; */
+  /* height: 100vh; */
   margin: 0px 160px;
   padding: 10px 0;
-  /* border: 1px black solid; */
-  /* border-radius: 28px; */
 }
-
-/* .wrapper {
-  background-color: #126adf;
-} */
 
 .wrapper {
   margin: 24px auto;
   width: 90%;
-  background: linear-gradient(-45deg, #124170, #67c090);
-  border-radius: 12px;
   padding: 16px;
-  /* border: 10px white solid; */
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 24px;
+}
+
+.title {
+  width: 100%;
+  background: linear-gradient(135deg, aqua, lime);
+  padding: 10px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.title > img {
+  width: 36px;
+  height: 36px;
+}
+
+.menu-box {
+  /* text-align: center; */
+  width: 50%;
+}
+
+.img-hero {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  object-position: 0 -320px;
+  border-radius: 16px;
+}
+
+.menu {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table,
+th,
+td {
+  border: 1px solid #d0d0d0;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 5px 10px;
+  pointer-events: visible;
+}
+tr:nth-child(odd) {
+  background-color: #efefef;
+  transition: ease-in-out;
+}
+
+tr:hover > :not(th) {
+  background-color: #dfdfdf;
+  transition-duration: 300ms;
+}
+
+.box-input {
+  /* background-color: aqua; */
+  border: 1px solid #dfdfdf;
+  width: 720px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+input {
+  width: 100%;
+  height: 100%;
+  margin-left: 10px;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+textarea {
+  width: 100%;
+  height: 100%;
+  margin-left: 10px;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+.btn {
+  padding: 10px 24px;
+  width: max-content;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 8px;
+  border: 2px solid rgba(77, 1, 77, 0.5);
+  background: linear-gradient(90deg, lime, aqua);
+  transition: all ease-in-out;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, rgb(0, 124, 0), rgb(0, 128, 128));
+  color: #fafafa;
+  transition-duration: 450ms;
+}
+
+.btn:not(:hover) {
+  background: linear-gradient(90deg, lime, aqua);
+  transition-duration: 450ms;
 }
